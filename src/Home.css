@@ -1,0 +1,29 @@
+.home-container {
+  background-image: url("assets/images/todo.jpg"); /* Path to your image */
+  background-size: cover;
+  background-position: center;
+  height: 100vh; /* Full screen height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  position: relative;
+}
+
+.overlay {
+  background-color: rgba(48, 34, 34, 0.5); /* Dark overlay for readability */
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: auto;
+}
